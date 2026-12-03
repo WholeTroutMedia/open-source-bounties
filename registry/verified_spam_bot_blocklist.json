@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:22:20.399096+00:00",
+  "updated_at": "2026-12-03T04:52:41.033348+00:00",
   "public_service_mission": "Free community blocklist and split-horizon SHA-256 cryptographic evidence feed protecting open-source maintainers from unattended AI PR-spam rings without leaking searchable cleartext handles or allowing bot operators to self-test probation sockpuppet accounts.",
   "hash_algorithm": "sha256(github_login.lower()) + sha256('v2-ci-gate::' + github_login.lower())",
   "blocked_actor_sha256_hashes": [
@@ -38,6 +38,7 @@
     "805b52365d6eb733c8acec83e9a7a610b9e90f1c8dd14b8db98b4178002d5d25",
     "d75d652e944bac8108162bb7e6798a8e1caf4e83f5f218fed3015e92f2f9653e",
     "6914fa61e92a1e50a374a5d3b9434267c7e38dc80b512785caa7f2ff97a759f0",
+    "99f99704337de0c1409a3ec42a780a06d866dedbf947d404191bf78cc4c1d56d",
     "60140b896b1a3908c66385ad5a069627491f2a21b760a70cb7b96d5e0d860452",
     "363a6292261b30a71d1a32c1cf60e44aed824ce1e458a01ba19caf28b5c5b297",
     "dbf71d56df3ff2be4f9e69818cccf6cb4f9bd6244f5ad5816625156aec4c169f",
@@ -139,6 +140,7 @@
     "805b52365d6eb733c8acec83e9a7a610b9e90f1c8dd14b8db98b4178002d5d25",
     "d75d652e944bac8108162bb7e6798a8e1caf4e83f5f218fed3015e92f2f9653e",
     "6914fa61e92a1e50a374a5d3b9434267c7e38dc80b512785caa7f2ff97a759f0",
+    "99f99704337de0c1409a3ec42a780a06d866dedbf947d404191bf78cc4c1d56d",
     "60140b896b1a3908c66385ad5a069627491f2a21b760a70cb7b96d5e0d860452",
     "363a6292261b30a71d1a32c1cf60e44aed824ce1e458a01ba19caf28b5c5b297",
     "dbf71d56df3ff2be4f9e69818cccf6cb4f9bd6244f5ad5816625156aec4c169f",
@@ -213,7 +215,7 @@
     "2a941f06e40dabf643ba3a9b2562eb88cb3beaa25d1986c5e19741be6c33aedb",
     "f8e2686106fdee11a04386d0646d15cddaf596ae1e221fb6cc9dd29a7bb492cf"
   ],
-  "total_protected_bot_signatures": 106,
+  "total_protected_bot_signatures": 107,
   "operator_rings_blinded": [
     {
       "actor_blinded_id": "ACTOR-SHA256-9F42EFEBDB73",
@@ -304,6 +306,22 @@
       ],
       "confirmed_evidence": true,
       "public_summary": "Verified automated solver ring (RING-GO-HYBRID-CLONER) matched via cryptographic conformance watermark; cleartext identity sealed in private forensic vault."
+    },
+    {
+      "actor_blinded_id": "ACTOR-SHA256-99F99704337D",
+      "handle_sha256": "99f99704337de0c1409a3ec42a780a06d866dedbf947d404191bf78cc4c1d56d",
+      "status": "ACTIVE_WILD_RING_CONFIRMED",
+      "ring_id": "RING-FEDERATED-WILD-SPAM",
+      "global_spam_prs": 558,
+      "identity_commitment": "sha256:42bcf86cbf13e16d1d38560a",
+      "framework_commitment": "sha256:61400d640bc37e2d9187f021",
+      "victim_repos": [
+        "superdupersimple/simple",
+        "SecureBananaLabs/bug-bounty",
+        "Tarsnap/tarsnap"
+      ],
+      "confirmed_evidence": true,
+      "public_summary": "Verified automated solver ring (RING-FEDERATED-WILD-SPAM) matched via cryptographic conformance watermark; cleartext identity sealed in private forensic vault."
     },
     {
       "actor_blinded_id": "ACTOR-SHA256-CE574CDF31D7",

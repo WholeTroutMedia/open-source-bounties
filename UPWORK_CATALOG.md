@@ -1,6 +1,6 @@
-# WholeTroutMedia · Engineering Capabilities & Verification Matrix
+# Inception Engine Systems · Engineering Capabilities & Verification Matrix
 
-This matrix summarizes the technical domains and verification standards practiced across **WholeTroutMedia** and **Inception Engine Systems** ([`inceptionengine.systems`](https://inceptionengine.systems)), maintained by **Justin Aharoni** ([@jaharoni](https://github.com/jaharoni) · [`contact@jaharoni.com`](mailto:contact@jaharoni.com)).
+This matrix summarizes the technical domains and verification standards practiced by **Inception Engine Systems** (`inceptionengine.systems`, [Inception-Engine-Systems/ies-baseline](https://github.com/Inception-Engine-Systems/ies-baseline) & [Inception-Engine-Systems/aegis-bot-shield](https://github.com/Inception-Engine-Systems/aegis-bot-shield)), maintained by **Justin Aharoni** ([@jaharoni](https://github.com/jaharoni) · [`contact@jaharoni.com`](mailto:contact@jaharoni.com)).
 
 *(Note: Commercial intake, paid retainers, and Stripe checkout links are paused while entity filing is in progress.)*
 
@@ -10,12 +10,12 @@ This matrix summarizes the technical domains and verification standards practice
 
 | Engineering Domain | Verification Standard | Reference |
 | :--- | :--- | :--- |
-| **Surgical Bug, Concurrency & Memory-Leak Verification** | `Verified Reproducer + 100% Patch Coverage` | [`CASE_STUDIES.md`](./CASE_STUDIES.md) |
-| **100% Patch Coverage & CI/CD Hardening** | `Verified Reproducer + 100% Patch Coverage` | [`CASE_STUDIES.md`](./CASE_STUDIES.md) |
-| **Model Context Protocol (MCP) & Async Stream Conformance** | `Verified Reproducer + 100% Patch Coverage` | [`CASE_STUDIES.md`](./CASE_STUDIES.md) |
-| **Applied AI, vLLM & GPU Inference Diagnostics** | `Verified Reproducer + 100% Patch Coverage` | [`CASE_STUDIES.md`](./CASE_STUDIES.md) |
-| **Distributed Systems, NixOS & Kubernetes Mesh Tooling** | `Verified Reproducer + 100% Patch Coverage` | [`CASE_STUDIES.md`](./CASE_STUDIES.md) |
-| **Watertight 3D Manifold & Spatial Computing Pipelines** | `Verified Reproducer + 100% Patch Coverage` | [`CASE_STUDIES.md`](./CASE_STUDIES.md) |
+| **Production Bug, Concurrency & Memory-Leak Rescue Sprint (Python, Rust, Go, PHP)** | `Verified Reproducer + 100% Patch Coverage` | [`CASE_STUDIES.md`](./CASE_STUDIES.md) |
+| **100% Test Coverage, Flaky-Test Eradication & CI/CD Pipeline Hardening** | `Verified Reproducer + 100% Patch Coverage` | [`CASE_STUDIES.md`](./CASE_STUDIES.md) |
+| **Custom Model Context Protocol (MCP) Server & Production AI Agent Pipeline** | `Verified Reproducer + 100% Patch Coverage` | [`CASE_STUDIES.md`](./CASE_STUDIES.md) |
+| **Enterprise ERP, FinTech & Legacy Codebase Modernization Sprint** | `Verified Reproducer + 100% Patch Coverage` | [`CASE_STUDIES.md`](./CASE_STUDIES.md) |
+| **Zero-Trust Security, Supply-Chain & Cryptographic Audit Remediation** | `Verified Reproducer + 100% Patch Coverage` | [`CASE_STUDIES.md`](./CASE_STUDIES.md) |
+| **React Native, TypeScript & Offline-First FinTech State Sync Rescue** | `Verified Reproducer + 100% Patch Coverage` | [`CASE_STUDIES.md`](./CASE_STUDIES.md) |
 
 ---
 

@@ -2,8 +2,26 @@
 
 Welcome to the public open-source engineering and verification ledger for **WholeTroutMedia** ([`https://github.com/WholeTroutMedia`](https://github.com/WholeTroutMedia)) and **Inception Engine Systems** ([`https://inceptionengine.systems`](https://inceptionengine.systems)), led and reviewed by **Justin Aharoni** ([@jaharoni](https://github.com/jaharoni) · `justin.aharoni@inceptionengine.systems` / `contact@jaharoni.com`).
 
----
+<!-- UNIFIED_CTO_TELEMETRY_START -->
+[![GitHub Stars](https://img.shields.io/github/stars/WholeTroutMedia/open-source-bounties?style=flat-square&logo=github&label=Stars&color=eab308)](https://github.com/WholeTroutMedia/open-source-bounties/stargazers) [![Upstream PRs](https://img.shields.io/badge/Upstream_OSS_PRs-12_Merged_%7C_9_In_Review-10b981?style=flat-square)](./CASE_STUDIES.md) [![Patch Coverage](https://img.shields.io/badge/Codecov_Patch_Coverage-100%25_Verified-2563eb?style=flat-square)](./CASE_STUDIES.md) [![Verified Case Studies](https://img.shields.io/badge/Verified_Case_Studies-114_Sealed-8b5cf6?style=flat-square)](./LEDGER.md) [![Medium Essays](https://img.shields.io/badge/Medium_Essays-%40jaharoni-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@jaharoni) [![Hugging Face Hub](https://img.shields.io/badge/Hugging_Face_Hub-jaharoni_%7C_1_Space_%26_1_Model-fcd34d?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/jaharoni) [![Personal Website](https://img.shields.io/badge/Website-justinaharoni.com-ec4899?style=flat-square)](https://justinaharoni.com)
 
+> ⭐ **Cloning from the terminal?** Bookmark the live verification feed & maintainer defense kits with 1 command: `gh repo star WholeTroutMedia/open-source-bounties`
+
+### Live Cross-Platform Engineering Portfolio & Community Directory
+
+| Engineering Channel | Live Verified Status | Proof & Direct Access |
+| :--- | :--- | :--- |
+| **Upstream Open-Source Pull Requests** | **`12` Merged** · **`9` Open in Review** (`21` Tracked) | Merged: `OpenHMD`, `InvenTree`, `Ecosyste.ms`, `Obsidian Raindrop` · In review: `Mergo`, `k3d`, `Haiti`, `Backlog MCP`, `Rencfs` ([`CASE_STUDIES.md`](./CASE_STUDIES.md)) |
+| **Engineering Essays & Field Notes (Medium)** | **Live Publication (`@jaharoni`)** | **[Triaging Bundled Node.js](https://medium.com/@jaharoni/triaging-bundled-node-js-0df99d805b74)** · [`medium.com/@jaharoni`](https://medium.com/@jaharoni) · [`RSS Feed`](https://medium.com/feed/@jaharoni) |
+| **Hugging Face Hub (`@jaharoni`)** | **`1` Live Space** · **`1` Model Card** | Interactive Engineering Portfolio & Open-Source Verification Space ([`huggingface.co/jaharoni`](https://huggingface.co/jaharoni)) |
+| **Verified Engineering Ledger** | **`114` Root-Cause Case Studies** | Standalone deterministic reproduction & regression suites (`verify_fix.py` exiting `0` in [`LEDGER.md`](./LEDGER.md)) |
+| **Aegis Bot-Shield & Prompt/Unicode X-Ray (`v0.1.0`)** | **Zero-Egress GitHub Action & ASGI/Edge Filter** | [`Inception-Engine-Systems/aegis-bot-shield`](https://github.com/Inception-Engine-Systems/aegis-bot-shield) · [`Live Browser X-Ray`](https://inception-engine-systems.github.io/aegis-bot-shield/) |
+| **Reference Micro-Tools & STIR+IESCS SDK** | **Zero-Dependency Python Utilities** | [`WholeTroutMedia/open-source-micro-tools`](https://github.com/WholeTroutMedia/open-source-micro-tools) · [`oss-verification-sandbox`](https://github.com/WholeTroutMedia/oss-verification-sandbox) |
+| **Inception Engine Systems (`@Inception-Engine-Systems`)** | **Clean-Room Tools & Interactive Micro-Apps** | [`github.com/Inception-Engine-Systems`](https://github.com/Inception-Engine-Systems) · [`ies-baseline`](https://inception-engine-systems.github.io/ies-baseline/) · [`dxf-acis`](https://inception-engine-systems.github.io/dxf-acis/) · [`nocturne-loom`](https://inception-engine-systems.github.io/nocturne-loom/) |
+| **Personal Website & Direct Contact** | **Justin Aharoni (`@jaharoni`)** | **Website**: [`justinaharoni.com`](https://justinaharoni.com) · **Essays**: [`medium.com/@jaharoni`](https://medium.com/@jaharoni) · **Contact**: [`justinaharoni.com/contact`](https://justinaharoni.com/contact) · **Email**: [`contact@jaharoni.com`](mailto:contact@jaharoni.com) |
+<!-- UNIFIED_CTO_TELEMETRY_END -->
+
+---
 ## Verified Upstream Merges & Active 100%-Covered Track Record
 
 We focus on clearing long-standing, high-complexity open-source issues with **100% patch test coverage**, strict static typechecking, and concise peer-to-peer engineering communication so maintainers can review and merge in `<= 2` turns:

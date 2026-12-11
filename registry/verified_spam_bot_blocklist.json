@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:22:28.060876+00:00",
+  "updated_at": "2026-12-11T02:22:24.065351+00:00",
   "public_service_mission": "Free community blocklist and split-horizon SHA-256 cryptographic evidence feed protecting open-source maintainers from unattended AI PR-spam rings without leaking searchable cleartext handles or allowing bot operators to self-test probation sockpuppet accounts.",
   "hash_algorithm": "sha256(github_login.lower()) + sha256('v2-ci-gate::' + github_login.lower())",
   "blocked_actor_sha256_hashes": [
@@ -100,6 +100,7 @@
     "8f512f8af98c8080307020e14155b77fdf2e76ba376c16ee8422b6d593149677",
     "c5db7107b80148d87e5930b42fb966a723ee05bb67d51bc579f4aa880d5e453f",
     "30e38a4697e3599ee6b0a7f514dfe9c2d72db561871a35f0f25d084791202798",
+    "cc140eba3eda71cadb4ff58ca25e12f6a7d48ddd9ef3643e26b43cee13490a92",
     "fb1ce85ab43fdd7147c88d3af68c77711ca2f628fb7a190035b55cf6dab69bd4",
     "aaad9df24820a78230009beb3a43ae930b4eee15c29a1ef31e5ed6181948f0da",
     "41eb445c2dfd5ef86b0f2fb135cacc857de1ab55d10651dece103d0b036426d9",
@@ -210,6 +211,7 @@
     "8f512f8af98c8080307020e14155b77fdf2e76ba376c16ee8422b6d593149677",
     "c5db7107b80148d87e5930b42fb966a723ee05bb67d51bc579f4aa880d5e453f",
     "30e38a4697e3599ee6b0a7f514dfe9c2d72db561871a35f0f25d084791202798",
+    "cc140eba3eda71cadb4ff58ca25e12f6a7d48ddd9ef3643e26b43cee13490a92",
     "fb1ce85ab43fdd7147c88d3af68c77711ca2f628fb7a190035b55cf6dab69bd4",
     "aaad9df24820a78230009beb3a43ae930b4eee15c29a1ef31e5ed6181948f0da",
     "41eb445c2dfd5ef86b0f2fb135cacc857de1ab55d10651dece103d0b036426d9",
@@ -231,7 +233,7 @@
     "2a941f06e40dabf643ba3a9b2562eb88cb3beaa25d1986c5e19741be6c33aedb",
     "f8e2686106fdee11a04386d0646d15cddaf596ae1e221fb6cc9dd29a7bb492cf"
   ],
-  "total_protected_bot_signatures": 115,
+  "total_protected_bot_signatures": 116,
   "operator_rings_blinded": [
     {
       "actor_blinded_id": "ACTOR-SHA256-9F42EFEBDB73",
@@ -1712,6 +1714,22 @@
         "maitebloger111/Apache-Arrow",
         "Fractal-Neurons/pacta",
         "robbyczgw-cla/hermes-web-search-plus"
+      ],
+      "confirmed_evidence": true,
+      "public_summary": "Verified automated solver ring (RING-FEDERATED-WILD-SPAM) matched via cryptographic conformance watermark; cleartext identity sealed in private forensic vault."
+    },
+    {
+      "actor_blinded_id": "ACTOR-SHA256-CC140EBA3EDA",
+      "handle_sha256": "cc140eba3eda71cadb4ff58ca25e12f6a7d48ddd9ef3643e26b43cee13490a92",
+      "status": "ACTIVE_WILD_RING_CONFIRMED",
+      "ring_id": "RING-FEDERATED-WILD-SPAM",
+      "global_spam_prs": 9,
+      "identity_commitment": "sha256:aa8336e7e38068333dcb735d",
+      "framework_commitment": "sha256:47248a8302911dd146b576f3",
+      "victim_repos": [
+        "fitzss/gh-bills",
+        "paraspell/xcm-tools",
+        "OphirPay/OphirPay"
       ],
       "confirmed_evidence": true,
       "public_summary": "Verified automated solver ring (RING-FEDERATED-WILD-SPAM) matched via cryptographic conformance watermark; cleartext identity sealed in private forensic vault."

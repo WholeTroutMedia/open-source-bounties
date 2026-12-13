@@ -1,6 +1,6 @@
 # WholeTroutMedia Open-Source Bounty & Patch Commitment Ledger
 
-*Last synchronized: 2026-12-12 13:46 UTC*
+*Last synchronized: 2026-12-13 13:48 UTC*
 
 To prevent automated third-party scrapers from front-running or spamming upstream maintainers while our patches are in human review, **all target repository names, issue numbers, diffs, and reproduction harnesses are blinded and held strictly inside our private vault (`WholeTroutMedia/bounty-solves-vault`) until upstream Pull Request submission.**
 
@@ -32,7 +32,8 @@ Each entry below records a timestamped, zero-knowledge SHA-256 Merkle commitment
 
 ## Payout & Settlement Coordinates
 
-- **GitHub Organization**: [`https://github.com/WholeTroutMedia`](https://github.com/WholeTroutMedia)
-- **Algora / Polar.sh / GitHub Sponsors**: Linked to `WholeTroutMedia` & `justin.aharoni@inceptionengine.systems`
+- **Primary GitHub Organization**: [`https://github.com/Inception-Engine-Systems`](https://github.com/Inception-Engine-Systems)
+- **Legacy Open-Source Ledger Archive**: [`https://github.com/WholeTroutMedia`](https://github.com/WholeTroutMedia)
+- **Algora / Polar.sh / GitHub Sponsors**: Linked to `Inception-Engine-Systems` / `WholeTroutMedia` & `justin.aharoni@inceptionengine.systems`
 - **Canonical Base / EVM Treasury**: `0xdb81Dc5C1d6b83c7882eDE2760295385cBA7Caee`
 - **Canonical Solana Treasury**: `AWa6UTmBPa1KT1bRrTGAHdhUe3yaZ4hvKxjJvB6hzcN9`

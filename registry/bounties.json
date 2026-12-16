@@ -27,7 +27,7 @@
     "verification_status": "PASS (Sealed Exit Code 0)",
     "status": "BLINDED_IN_PRIVATE_VAULT",
     "commitment_path": "commitments/WTM-SEAL-002/solve_envelope.sealed.json",
-    "updated_at": "2026-12-13T13:48:42.942051+00:00"
+    "updated_at": "2026-12-16T13:47:02.473429+00:00"
   },
   {
     "seal_id": "WTM-SEAL-003",
